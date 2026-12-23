@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hola, soy Diego 👋
 
-<!--
-**Diegopil03/Diegopil03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador de software con IA en Ciudad de México.
 
-Here are some ideas to get you started:
+## Proyectos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Altirium**: plataforma SaaS multi-tenant para la operación de ISPs.
+
+• Tickets de soporte y agenda de técnicos
+
+• Chatbot de atención por WhatsApp
+
+• Monitoreo de red (MikroTik y OLT)
+
+## Tecnologías
+
+React · TypeScript · Vite · Tailwind · Supabase · PostgreSQL · n8n · Twilio · Ubuntu
+
+*El código es privado. Con gusto muestro una demo.*
